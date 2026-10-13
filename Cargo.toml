@@ -1,0 +1,15 @@
+[package]
+name = "valoric"
+version = "0.1.0"
+edition = "2024"
+description = "Valoric — a closed typed algebra for application construction. The interlingua runtime."
+license = "MIT"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }
+
+[[bin]]
+name = "valoric"
+path = "src/main.rs"
